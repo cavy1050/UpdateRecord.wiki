@@ -1,4 +1,4 @@
-| Config ID  | Config Note  |  Config OldValue  |  Config NewValue  |  Config Change Time  |
+| Config ID  | Config Note  |  Config OldValue  |  Config NewValue  |  Config Change Date  |
 | --------   | -----   | ---- | --------  | ----- |
 | 6C76       |补记账作废是否允许修改数量| 是 | 否 | 2020-03-18 |
 | 6D37       |欠费恢复领药中，正常未发药作废界面，数量是否允许修改| 是 | 否 | 2020-03-18 |

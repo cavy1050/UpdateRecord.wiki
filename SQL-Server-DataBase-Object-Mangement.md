@@ -17,4 +17,5 @@
 | 172.20.0.40\MZ | THIS_MZ | Proc  | usp_zzj_cfjs | yade | 2020-01-08 | √ | √ | √ | | | | | | |
 | 172.20.0.40\MZ | THIS_MZ | Proc  | usp_zzxt_getzybrjbxx_ls | yade | 2020-06-03 | √ | √ | √ | | | | | | |
 |  |
-| 172.20.0.40\MZ | THIS_MZ | Proc  | usp_zzxt_getzybrjbxx_ls | yade2 | 2020-06-03 | √ | √ | √ | | | | | | |
+| 172.20.0.43\LIS | DBLis50 | Table | Lis_List | yade2 | - | √ | |  | √ | | | | √ | √ |
+| 172.20.0.43\LIS | DBLis50 | Table | Mis_Report | yade2 | - | √ | |  | √ | | | | √ | √ |

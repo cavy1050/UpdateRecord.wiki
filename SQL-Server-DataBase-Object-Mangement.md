@@ -19,3 +19,13 @@
 |  |
 | 172.20.0.43\LIS | DBLis50 | Table | Lis_List | yade2 | - | √ | |  | √ | | | | √ | √ |
 | 172.20.0.43\LIS | DBLis50 | Table | Mis_Report | yade2 | - | √ | |  | √ | | | | √ | √ |
+
+| 172.20.0.43\LIS | DBLis50	视图	yd_zjbg_britems	yade2	yade	2018.10.17
+172.20.0.43\LIS	DBLis50	视图	yd_zjbg_brlist	yade2	yade	2018.10.17
+172.20.0.43\LIS	DBLis50	视图	yd_zjbg_BrMisPyResult	yade2	yade	2018.10.17
+172.20.0.43\LIS	DBLis50	视图	yd_zjbg_BrMisResult	yade2	yade	2018.10.17
+172.20.0.43\LIS	DBLis50	视图	yd_zjbg_BrMisYxResult	yade2	yade	2018.10.17
+172.20.0.43\LIS	DBLis50	视图	yd_zjbg_brresult	yade2	yade	2018.10.17
+172.20.0.43\LIS	DBLis50	视图	yd_zjbg_Instrument	yade2	yade	2018.10.17
+172.20.0.43\LIS	DBLis50	存储过程	usp_yyjk_txmReturn	yade2	yade	2018.10.17
+172.20.0.43\LIS	DBLis50	存储过程	lsp_UdpatePrintFlag	yade2	yade	2018.10.17

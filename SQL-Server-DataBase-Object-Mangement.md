@@ -74,6 +74,6 @@
 | 172.20.0.40\MZ | TJGL | Table | EXAM_SFXMK| mtjk | 2020.07.01 | √ | | | | | | | √ | |
 | 172.20.0.40\MZ | TJGL | Table | EXAM_TJSFXMDYK | mtjk | 2020.07.01 | √ | | | | | | | √ | |
 | 172.20.0.40\MZ | TJGL | Table | SYS_PK_COLUMN  | mtjk | 2020.07.13 | √ | | | | | | | √ | |
-| 172.20.0.40\MZ | TJGL | Table | EXAM_TJTCXMK   | mtjk | 2020.07.13 | √ | | | | | √ | √ | √ | |
+| 172.20.0.40\MZ | TJGL | Table | EXAM_TJTCXMK   | mtjk | 2020.07.13 | √ | | | | √ | √ | √ | √ | |
 | 172.20.0.40\MZ | TJGL | Table | EXAM_TJRYSFXXK | mtjk | 2020.07.13 | √ | | | | | √ | | √ |  |
 | 172.20.0.40\MZ | TJGL | Proc  | usp_tj_getkeyvalue | mtjk | 2020.07.01 | √ | √ | √ | | | | | | |

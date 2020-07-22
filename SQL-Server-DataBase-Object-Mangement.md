@@ -27,3 +27,9 @@
 | 172.20.0.43\LIS | DBLis50 | View  | yd_zjbg_Instrument    | yade2 | 2018.10.17 | √ | | | | | | | √ | √ |
 | 172.20.0.43\LIS | DBLis50 | Proc  | usp_yyjk_txmReturn    | yade2 | 2018.10.17 | √ | √ | √ | | | | | √ | √ |
 | 172.20.0.43\LIS | DBLis50 | Proc  | lsp_UdpatePrintFlag   | yade2 | 2018.10.17 | √ | √ | √ | | | | | √ | √ |
+|  |
+| 172.20.0.40\MZ  | THIS_MZ | View  | PATIENT | HD  | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ  | THIS_MZ | View  | PATIENT_ORDERS| HD | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ  | THIS_MZ | View  | PATIENT_VISIT | HD | - | √ | | | | | | | √ | √ |
+| 172.20.0.43\LIS | DBLis50 | View  | PATIENT_ASSAY_RECORD | HD | - | √ | | | | | | | √ | √ |
+| 172.20.0.43\LIS | DBLis50 | View  | patient_pacs | HD | - | √ | | | | | | | √ | √ |

@@ -55,7 +55,7 @@
 | 172.20.0.40\MZ | TJGL | Table | EXAM_TJRYK | mtjk | 2020.07.01 | √ | | | | | √ | √ | √ |  |
 | 172.20.0.40\MZ | TJGL | Table | EXAM_BRXXK | mtjk | 2020.07.01 | √ | | | | | √ | √ | √ |  |
 | 172.20.0.40\MZ | TJGL | Table | EXAM_DWBMK | mtjk | 2020.07.01 | √ | | | | | √ | √ | √ |  |
-| 172.20.0.40\MZ | TJGL | Table | EXAM_TJRYXMK| mtjk | 2020.07.01 | √ | | | | √ | √ | √ |  |
+| 172.20.0.40\MZ | TJGL | Table | EXAM_TJRYXMK| mtjk | 2020.07.01 | √ | | | | | √ | √ | √ |  |
 | 172.20.0.40\MZ | TJGL | Table | EXAM_DWTJJLK| mtjk | 2020.07.01 | √ | | | | | √ | √ | √ |  |
 | 172.20.0.40\MZ | TJGL | Table | EXAM_TJRYK_EXTEND| mtjk | 2020.07.01 | √ | | | | | √ | √ | √ |  |
 | 172.20.0.40\MZ | TJGL | Table | EXAM_BGDYJLK | mtjk | 2020.07.01 | √ | | | | | √ | √ | √ |  |

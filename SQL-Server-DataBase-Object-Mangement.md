@@ -33,3 +33,18 @@
 | 172.20.0.40\MZ  | THIS_MZ | View  | PATIENT_VISIT | HD | - | √ | | | | | | | √ | √ |
 | 172.20.0.43\LIS | DBLis50 | View  | PATIENT_ASSAY_RECORD | HD | - | √ | | | | | | | √ | √ |
 | 172.20.0.43\LIS | DBLis50 | View  | patient_pacs | HD | - | √ | | | | | | | √ | √ |
+|  |
+| 172.20.0.40\MZ | THIS_MZ | Table | SF_FPDJK | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | Table | YY_KSBMK | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | Table | YY_ZGBMK | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | view_bus_mx_yl  | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | view_bus_mx_yl_330044  | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | view_bus_mx_yl_330048  | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | view_bus_mxitem_yl	    | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | view_bus_mxitem_yl_330044  | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | view_bus_mxitem_yl_330048  | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | VW_GHMXK  | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | VW_GHZDK  | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | VW_MZBRJSK| czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | VW_MZCFK  | czpj | - | √ | | | | | | | √ | √ |
+| 172.20.0.40\MZ | THIS_MZ | View  | VW_SFFPMXDYK | czpj | - | √ | | | | | | | √ | √ |

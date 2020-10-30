@@ -79,3 +79,7 @@
 | 172.20.0.40\MZ | TJGL | Table | EXAM_TJTCXMK   | mtjk | 2020.07.13 | √ | | | | √ | √ | √ | √ | |
 | 172.20.0.40\MZ | TJGL | Table | EXAM_TJRYSFXXK | mtjk | 2020.07.13 | √ | | | | | √ | | √ |  |
 | 172.20.0.40\MZ | TJGL | Proc  | usp_tj_getkeyvalue | mtjk | 2020.07.01 | √ | √ | √ | | | | | | |
+| 172.20.0.41\ZY | THIS_ZY | Proc  | usp_zhbfjk_savesmtzinfo | zhbq | 2020.10.21 | √ | √ | √ | | | | | | |
+| 172.20.0.41\ZY | BQHS | Table | NMR_TWD | zhbq | 2020.10.21 | √ | √ | √ | | | √ | | | |
+| 172.20.0.41\ZY | BQHS | Table | NMR_TWDMX | zhbq | 2020.10.21 | √ | √ | √ | | | √ | √ | | |
+| 172.20.0.41\ZY | COMMON | Table | SYS_PK_COLUMN | zhbq | 2020.10.21 | √ | √ | √ | | |  | √ | | |

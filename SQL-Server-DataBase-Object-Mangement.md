@@ -84,3 +84,4 @@
 | 172.20.0.41\ZY | BQHS | Table | NMR_TWD | zhbq | 2020.10.21 | √ |  |  | | | √ | | √ | |
 | 172.20.0.41\ZY | BQHS | Table | NMR_TWDMX | zhbq | 2020.10.21 | √ |  |  | | | √ | √ | √ | |
 | 172.20.0.41\ZY | COMMON | Table | SYS_PK_COLUMN | zhbq | 2020.10.21 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | TJGL | View | VW_GMDLJ | gmd | 2021.05.24 | √ |  |  | | |  | √ | √ | |

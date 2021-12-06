@@ -85,3 +85,8 @@
 | 172.20.0.41\ZY | BQHS | Table | NMR_TWDMX | zhbq | 2020.10.21 | √ |  |  | | | √ | √ | √ | |
 | 172.20.0.41\ZY | COMMON | Table | SYS_PK_COLUMN | zhbq | 2020.10.21 | √ |  |  | | |  | √ | √ | |
 | 172.20.0.40\MZ | TJGL | View | VW_GMDLJ | gmd | 2021.05.24 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | FZJH_DOCQUEINFO | szsh | 2021.12.06 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | FZJH_DOCTORLIST | szsh | 2021.12.06 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | FZJH_PATGHINFO  | szsh | 2021.12.06 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | FZJH_PATINFO  | szsh | 2021.12.06 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | FZJH_QUEINFO  | szsh | 2021.12.06 | √ |  |  | | |  | √ | √ | |

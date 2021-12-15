@@ -7,8 +7,8 @@
 | 172.20.0.41\ZY | BQHS | Table | NMR_TWD | zhbq | 2020.10.21 | √ |  | | | √ | | √ | |
 | 172.20.0.41\ZY | BQHS | Table | NMR_TWDMX | zhbq | 2020.10.21 | √ |  | | | √ | √ | √ | |
 | 172.20.0.41\ZY | COMMON | Table | SYS_PK_COLUMN | zhbq | 2020.10.21 | √ |  |  | |  | √ | √ | |
-| 172.20.0.41\ZY | THIS_ZY | Proc | GETCODELISTBYCODE | ynsf | 2021.12.15 | √ | √ | | | | | | |
-| 172.20.0.41\ZY | THIS_ZY | Proc | GETINPVISITCHANGELIST | ynsf | 2021.12.15 | √ | √ | | | | | | |
-| 172.20.0.41\ZY | THIS_ZY | Proc | GETEMRLISTBYVISITID | ynsf | 2021.12.15 | √ | √ | | | | | | |
-| 172.20.0.41\ZY | THIS_ZY | Proc | GETEMRMAINPAGEBYEMRID | ynsf | 2021.12.15 | √ | √ | | | | | | |
-| 172.20.0.41\ZY | THIS_ZY | Proc | GETPATIENTINFO | ynsf | 2021.12.15 | √ | √ | | | | | | |
+| 172.20.0.41\ZY | CISDB | Proc | GETCODELISTBYCODE | ynsf | 2021.12.15 | √ | √ | | | | | | |
+| 172.20.0.41\ZY | CISDB | Proc | GETINPVISITCHANGELIST | ynsf | 2021.12.15 | √ | √ | | | | | | |
+| 172.20.0.41\ZY | CISDB | Proc | GETEMRLISTBYVISITID | ynsf | 2021.12.15 | √ | √ | | | | | | |
+| 172.20.0.41\ZY | CISDB | Proc | GETEMRMAINPAGEBYEMRID | ynsf | 2021.12.15 | √ | √ | | | | | | |
+| 172.20.0.41\ZY | CISDB | Proc | GETPATIENTINFO | ynsf | 2021.12.15 | √ | √ | | | | | | |

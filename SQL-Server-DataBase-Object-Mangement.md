@@ -90,3 +90,6 @@
 | 172.20.0.40\MZ | THIS_MZ | View | FZJH_PATGHINFO  | szsh | 2021.12.06 | √ |  |  | | |  | √ | √ | |
 | 172.20.0.40\MZ | THIS_MZ | View | FZJH_PATINFO  | szsh | 2021.12.06 | √ |  |  | | |  | √ | √ | |
 | 172.20.0.40\MZ | THIS_MZ | View | FZJH_QUEINFO  | szsh | 2021.12.06 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | FZJH_DOCQUEINFOGETPB | szsh | 2021.12.27 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | FZJH_PATGHINFOPB | szsh | 2021.12.27 | √ |  |  | | |  | √ | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | FZJH_QUEINFOGETPB | szsh | 2021.12.27 | √ |  |  | | |  | √ | √ | |

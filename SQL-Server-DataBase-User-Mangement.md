@@ -7,6 +7,6 @@
 | 172.20.0.40\MZ | mzsa | P@ssw0rd | public,sysadmin | null | null | --- | --- | 卫宁链接服务器专用 |
 | 172.20.0.40\MZ | tjsa | P@ssw0rd | public,sysadmin | BASICDB,COMMON,THIS_MZ,TJGL,master,model,msdb,tempdb | null | --- | --- | 卫宁链接服务器专用 |
 | 172.20.0.40\MZ | gmd | gmd | public | TJGL | null | --- | --- | 骨密度联机 |
-| 172.20.0.40\MZ | szsh| szsh| public | THIS_MZ | null | 2021.12.06 | --- | 门诊排队叫号 |
+| 172.20.0.40\MZ | szsh| szsh| public | THIS_MZ | null | 2021.12.06 | --- | 门诊排队叫号(神州视翰) |
 | 172.20.0.40\MZ | xtjc | xtjc | public | THIS_MZ | null | 2022.02.16 | --- | 肾病管理接口 |
 | 172.20.0.43\LIS | lissa | Cqdxcyy-lis-2019 | sysadmin | DBLis50 | null | 2022.03.10 | |  |

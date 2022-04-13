@@ -12,3 +12,4 @@
 | 172.20.0.41\ZY | CISDB | Proc | GETEMRLISTBYVISITID | ynsf | 2021.12.15 | √ | √ | | | | | | |
 | 172.20.0.41\ZY | CISDB | Proc | GETEMRMAINPAGEBYEMRID | ynsf | 2021.12.15 | √ | √ | | | | | | |
 | 172.20.0.41\ZY | CISDB | Proc | GETPATIENTINFO | ynsf | 2021.12.15 | √ | √ | | | | | | |
+| 172.20.0.41\ZY | CISDB | Proc | getStaffInfoById | ynsf | 2022.04.13 | √ | √ | | | | | | |

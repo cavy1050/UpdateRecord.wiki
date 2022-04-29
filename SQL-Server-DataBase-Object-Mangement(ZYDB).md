@@ -12,9 +12,9 @@
 | 172.20.0.41\ZY | CISDB | Proc | GETEMRLISTBYVISITID | ynsf | 2021.12.15 | √ | √ | | | | | | |
 | 172.20.0.41\ZY | CISDB | Proc | GETEMRMAINPAGEBYEMRID | ynsf | 2021.12.15 | √ | √ | | | | | | |
 | 172.20.0.41\ZY | CISDB | Proc | GETPATIENTINFO | ynsf | 2021.12.15 | √ | √ | | | | | | |
-| 172.20.0.41\ZY | CISDB | Proc | getStaffInfoById | ynsf | 2022.04.13 | √ | √ | | | | | | |
 | 172.20.0.41\ZY | CISDB | VIEW | EMR_SYS_DQDMK | ynsf | 2022.04.13 | √ |  | | | | | √ | |
 | 172.20.0.41\ZY | CISDB | Table | EMR_SYS_ZDFLMXK | ynsf | 2022.04.13 | √ |  | | | | | √ | |
 | 172.20.0.41\ZY | CISDB | Table | PUB_MZDMK | ynsf | 2022.04.14 | √ |  | | | | | √ | |
 | 172.20.0.41\ZY | CISDB | Table | CPOE_BRSYK | ynsf | 2022.04.14 | √ |  | | | | | √ | |
 | 172.20.0.41\ZY | CISDB | Table | EMR_BRZDQK | ynsf | 2022.04.14 | √ |  | | | | | √ | |
+| 172.20.0.41\ZY | CISDB | Proc | GETSTAFFINFOBYID | ynsf | 2022.04.29 | √ | √ | | | | | | |

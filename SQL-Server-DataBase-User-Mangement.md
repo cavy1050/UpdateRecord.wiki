@@ -11,3 +11,5 @@
 | 172.20.0.40\MZ | xtjc | xtjc | public | THIS_MZ | null | 2022.02.16 | --- | 肾病管理接口 |
 | 172.20.0.43\LIS | lissa | Cqdxcyy-lis-2019 | sysadmin | DBLis50 | null | 2022.03.10 | |  |
 | 172.20.0.41\ZY | ynsf | ynsf | public | CISDB | null | 2022.04.13 | --- | 院内随访接口--重庆众康云 |
+| 172.20.0.40\MZ | mkhlyy | mkhlyy | public | THIS_MZ | null | 2022.08.31 | --- | 美康合理用药 |
+| 172.20.0.41\ZY | mkhlyy | mkhlyy | public | THIS_ZY | null | 2022.08.31 | --- | 美康合理用药 |

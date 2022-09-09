@@ -65,12 +65,12 @@
 | 172.20.0.40\MZ | THIS_MZ | View | FZJH_PATGHINFOPB | szsh | 2021.12.27 | √ |  |  | | |  | √ | √ | |
 | 172.20.0.40\MZ | THIS_MZ | View | FZJH_QUEINFOGETPB | szsh | 2021.12.27 | √ |  |  | | |  | √ | √ | |
 | 172.20.0.40\MZ | THIS_MZ | View | FZJH_PATGHINFOYY | szsh | 2022.03.24 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_allergen_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_cost_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_disease_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_exam_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_lab_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_orders_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_patient_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_presc_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
-| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_register_record_view_NEW | mkhlyy | 2022.08.31 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_allergen_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_cost_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_disease_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_exam_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_lab_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_orders_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_patient_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_presc_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |
+| 172.20.0.40\MZ | THIS_MZ | View | mdc2_mz_register_record_view | mkhlyy | 2022.09.09 | √ |  |  | | |  | | √ | |

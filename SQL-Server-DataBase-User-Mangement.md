@@ -11,6 +11,7 @@
 | szsh| szsh| public | THIS_MZ | 2021.12.06 | --- | 门诊排队叫号(神州视翰) |  
 | xtjc | xtjc | public | THIS_MZ | 2022.02.16 | --- | 肾病管理接口 |  
 | mkhlyy | mkhlyy | public | THIS_MZ | 2022.08.31 | --- | 美康合理用药 |  
+| 5dzx| 5dzx| public | THIS_MZ | 2023.09.04 | --- | 5大中心 |  
 
 #  Server Instance 172.20.0.41\ZY
 | Name | Password | Server Role | Mapping DataBase Name | Authorized Time | Revoked Time | Memo |
@@ -22,3 +23,4 @@
 |Server Login Name|Server Login Password|Server Role|Mapping DataBase Name|DataBase Identity| Authorized Time | Revoked Time | Memo |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | lissa | Cqdxcyy-lis-2019 | sysadmin | DBLis50 | null | 2022.03.10 | |  |
+| 5dzx| 5dzx| public | THIS_MZ | 2023.09.04 | --- | 5大中心 | 

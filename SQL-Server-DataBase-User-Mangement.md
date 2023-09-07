@@ -24,3 +24,45 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | lissa | Cqdxcyy-lis-2019 | sysadmin | DBLis50 | null | 2022.03.10 | |  |
 | 5dzx| 5dzx| public | THIS_MZ | 2023.09.04 | --- | 5大中心 | 
+
+#  Server Instance 172.20.9.172
+|Server Login Name|Server Login Password|Server Role|Mapping DataBase Name|DataBase Identity| Authorized Time | Revoked Time | Memo |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| sfxt| sfxt | public | THIS_MZ | ---| 2023.09.07 | | 随访系统 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

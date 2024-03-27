@@ -14,6 +14,7 @@
 | 5dzx| 5dzx| public | THIS_MZ | 2023.09.04 | --- | 5大中心 |  
 | jxxt| jxxt| public | THIS_MZ | 2024.01.06 | --- | 绩效管理系统 |  
 | zktj| zktj| public | TJGL| 2024.02.21 | --- | 中科体检管理系统--数据库查询权限 |  
+| xtjc | xtjc | public | THIS_MZ | 2024.03.27 | --- | 血糖检测仪接口 |  
 
 #  Server Instance 172.20.0.41\ZY
 | Name | Password | Server Role | Mapping DataBase Name | Authorized Time | Revoked Time | Memo |

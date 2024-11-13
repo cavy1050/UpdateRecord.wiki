@@ -22,6 +22,7 @@
 | ynsf | ynsf | public | CISDB | 2022.04.13 | --- | 院内随访接口--重庆众康云 |
 | mkhlyy | mkhlyy | public | THIS_ZY | 2022.08.31 | --- | 美康合理用药 |
 | ycfxt| ycfxt| public | THIS_ZY | 2023.11.17 | --- | 孕产妇系统 |
+| drg | drg | public | THIS_ZY | 2024.11.13 | --- | drg/医保控费系统-聚辉广/千特路 |
 
 #  Server Instance 172.20.0.43\LIS
 |Server Login Name|Server Login Password|Server Role|Mapping DataBase Name|DataBase Identity| Authorized Time | Revoked Time | Memo |

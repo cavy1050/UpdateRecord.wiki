@@ -23,6 +23,7 @@
 | mkhlyy | mkhlyy | public | THIS_ZY | 2022.08.31 | --- | 美康合理用药 |
 | ycfxt| ycfxt| public | THIS_ZY | 2023.11.17 | --- | 孕产妇系统 |
 | drg | drg | public | THIS_ZY | 2024.11.13 | --- | drg/医保控费系统-聚辉广/千特路 |
+| rmsx| rmsx | public | THIS_ZY | 2025.07.08 | --- | 瑞美输血系统-查询用户对应设置 |
 
 #  Server Instance 172.20.0.43\LIS
 |Server Login Name|Server Login Password|Server Role|Mapping DataBase Name|DataBase Identity| Authorized Time | Revoked Time | Memo |

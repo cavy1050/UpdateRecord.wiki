@@ -37,6 +37,11 @@
 | sfxt| sfxt | public | THIS_MZ | ---| 2023.09.07 | | 随访系统 |
 | kqkyy | kqkyy| public | THIS_MZ | ---| 2023.09.20 | | 口腔科医院调取费用使用 |
 
+#  Server Instance 172.20.9.200
+|Server Login Name|Server Login Password|Server Role|Mapping DataBase Name|DataBase Identity| Authorized Time | Revoked Time | Memo |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| cydxcbas| cydxcbas| public | BAGL_JAVA| ---| 2025.07.22 | | 病案室维护医保结算清单用户 |
+
 
 
 

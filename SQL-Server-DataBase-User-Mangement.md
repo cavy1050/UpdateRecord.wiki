@@ -24,6 +24,7 @@
 | ycfxt| ycfxt| public | THIS_ZY | 2023.11.17 | --- | 孕产妇系统 |
 | drg | drg | public | THIS_ZY | 2024.11.13 | --- | drg/医保控费系统-聚辉广/千特路 |
 | rmsx| rmsx | public | THIS_ZY | 2025.07.08 | --- | 瑞美输血系统-查询用户对应设置 |
+| qtl| qtl| public | THIS_ZY | 2026.08.11 | --- | 医保控费系统视图接口-千特路 |
 
 #  Server Instance 172.20.0.43\LIS
 |Server Login Name|Server Login Password|Server Role|Mapping DataBase Name|DataBase Identity| Authorized Time | Revoked Time | Memo |
